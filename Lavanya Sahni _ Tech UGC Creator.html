@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Lavanya Sahni | Tech UGC Creator</title>
+<meta name="claude:search" content="Studio-style portfolio for a tech UGC creator. Visitors see a bold hero, sample video work linked to a reel library, paid brand clients Allipo and Singdia, a five-step process and a contact button. Dark, modern look similar to a creator agency site.">
+<style>
+:root{--bg:#f6f5f1;--surface:#fff;--text:#111218;--muted:#5f6272;--line:#e3e2dc;--accent:#5b4bff;--accent2:#ff5c8a;--on:#fff;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:light}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0b0c10;--surface:#15171f;--text:#f3f3f6;--muted:#9a9db0;--line:#262938;--accent:#8c82ff;--accent2:#ff7aa0;--on:#0b0c10;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0b0c10;--surface:#15171f;--text:#f3f3f6;--muted:#9a9db0;--line:#262938;--accent:#8c82ff;--accent2:#ff7aa0;--on:#0b0c10;color-scheme:dark}
+*{box-sizing:border-box}
+html{scroll-padding-top:calc(env(safe-area-inset-top,0px) + 70px);scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--text);font:16px/1.6 "Inter",system-ui,-apple-system,"Segoe UI",sans-serif}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+header.top{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.bar{display:flex;align-items:center;justify-content:space-between;height:64px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:700}
+.dot{width:32px;height:32px;border-radius:50%;background:linear-gradient(135deg,var(--accent),var(--accent2))}
+.avatar{width:46px;height:46px;border-radius:50%;background:linear-gradient(135deg,var(--accent),var(--accent2));object-fit:cover;object-position:center top;display:block;flex:none}
+.links a{color:var(--muted);text-decoration:none;font-size:14px;margin-right:22px}
+.links a:hover{color:var(--text)}
+.btn{display:inline-block;padding:12px 22px;border-radius:99px;text-decoration:none;font-weight:600;font-size:15px}
+.btn.p{background:var(--text);color:var(--bg)}
+.btn.g{border:1px solid var(--line);color:var(--text);background:var(--surface)}
+.hero{padding:72px 0 48px;text-align:center}
+.pill{display:inline-block;font-size:13px;color:var(--muted);border:1px solid var(--line);background:var(--surface);padding:5px 14px;border-radius:99px}
+h1{font-size:clamp(38px,8vw,76px);line-height:1.04;margin:20px auto 18px;letter-spacing:-.03em;max-width:820px}
+h1 em{font-style:normal;background:linear-gradient(90deg,var(--accent),var(--accent2));-webkit-background-clip:text;background-clip:text;color:transparent}
+.lead{color:var(--muted);max-width:560px;margin:0 auto 28px;font-size:18px}
+.cta .btn{margin:0 5px 10px}
+.stats{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin-top:20px}
+.stats span{font-size:13px;color:var(--muted);border:1px solid var(--line);border-radius:99px;padding:4px 12px}
+section{padding:64px 0}
+.eyebrow{color:var(--accent);font-size:13px;font-weight:700;letter-spacing:.08em;text-transform:uppercase}
+h2{font-size:clamp(26px,4vw,38px);letter-spacing:-.02em;margin:6px 0 28px;line-height:1.15}
+.reels{display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:14px}
+.tile{position:relative;aspect-ratio:9/16;border-radius:18px;overflow:hidden;text-decoration:none;color:#fff;display:flex;flex-direction:column;justify-content:flex-end;padding:14px;background:linear-gradient(160deg,var(--c1),var(--c2));border:1px solid var(--line)}
+.tile::after{content:"";position:absolute;inset:0;background:linear-gradient(transparent 50%,rgba(0,0,0,.55))}
+.tile *{position:relative;z-index:1}
+.play{position:absolute!important;top:50%;left:50%;transform:translate(-50%,-50%);width:48px;height:48px;border-radius:50%;background:rgba(255,255,255,.9);color:#111;display:grid;place-items:center;font-size:16px;padding-left:3px;z-index:2}
+.tile b{font-size:15px}.tile small{opacity:.85}
+.vid{margin:0;background:var(--surface);border:1px solid var(--line);border-radius:18px;overflow:hidden}
+.vid video{display:block;width:100%;aspect-ratio:9/16;object-fit:cover;background:#000}
+.vid figcaption{padding:12px 14px}.vid figcaption b{display:block;font-size:15px}.vid figcaption small{color:var(--muted);font-size:13px}
+.clients{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:20px;padding:26px}
+.card .logo{width:48px;height:48px;border-radius:14px;background:linear-gradient(135deg,var(--accent),var(--accent2));color:#fff;display:grid;place-items:center;font-weight:800;font-size:20px;margin-bottom:14px}
+.card h3{margin:0 0 6px;font-size:20px}.card p{margin:0;color:var(--muted);font-size:15px}
+.tag{display:inline-block;font-size:12px;color:var(--accent);font-weight:700;margin-bottom:8px;text-transform:uppercase;letter-spacing:.06em}
+.steps{display:flex;gap:14px;overflow-x:auto;padding-bottom:8px;scroll-snap-type:x mandatory}
+.step{flex:0 0 220px;scroll-snap-align:start;background:var(--surface);border:1px solid var(--line);border-radius:20px;padding:22px}
+.step i{font-style:normal;color:var(--accent);font-weight:800;font-size:14px}
+.step h3{margin:6px 0;font-size:18px}.step p{margin:0;color:var(--muted);font-size:14px}
+.hint{color:var(--muted);font-size:13px;margin-top:8px}
+.contact{text-align:center;background:var(--surface);border:1px solid var(--line);border-radius:28px;padding:56px 20px}
+.contact p{color:var(--muted);max-width:480px;margin:0 auto 24px}
+footer{padding:32px 0 48px;color:var(--muted);font-size:14px;text-align:center}
+@media(max-width:640px){.links a:not(.keep){display:none}.hero{padding-top:48px}}
+@media print{header.top,.btn{display:none}}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap bar">
+<div class="brand"><img class="avatar" src="photo.png" alt="Lavanya Sahni" width="46" height="46">Lavanya Sahni</div>
+<nav class="links"><a href="#work">Work</a><a href="#clients">Clients</a><a href="#process">Process</a><a class="btn p keep" href="mailto:lavanyaugc28@gmail.com?subject=UGC%20enquiry" style="color:var(--bg);margin:0">Get your ads made</a></nav>
+</div></header>
+
+<main class="wrap">
+<div class="hero">
+<span class="pill">Tech UGC creator</span>
+<h1>Tech videos people <em>actually watch</em></h1>
+<p class="lead">Honest demos, real reactions and hooks built for short-form. I help tech brands turn features into content that earns clicks.</p>
+<div class="cta"><a class="btn p" href="#work">See my work</a><a class="btn g" href="mailto:lavanyaugc28@gmail.com?subject=UGC%20enquiry">Contact</a></div>
+<div class="stats"><span>Product demos</span><span>Unboxings</span><span>Reviews</span><span>Ad hooks</span></div>
+</div>
+
+<section id="work">
+<div class="eyebrow">Sample work</div>
+<h2>Content that stops the scroll</h2>
+<div class="reels">
+<figure class="vid"><video controls playsinline preload="metadata" src="AlippoUGC.mp4#t=0.5"></video><figcaption><b>Allipo</b><small>Paid work · AI cofounder demo</small></figcaption></figure>
+<figure class="vid"><video controls playsinline preload="metadata" src="SingdiaUGC.mp4#t=0.5"></video><figcaption><b>Singdia</b><small>Paid work · Reaction-style ad</small></figcaption></figure>
+<figure class="vid"><video controls playsinline preload="metadata" src="Lockedinai.mp4#t=0.5"></video><figcaption><b>Lockedin AI</b><small>Example · POV hook</small></figcaption></figure>
+<figure class="vid"><video controls playsinline preload="metadata" src="Solvey.ai_ugcexamplevideo.mp4#t=0.5"></video><figcaption><b>Solvey AI</b><small>Example · Study tool explainer</small></figcaption></figure>
+<figure class="vid"><video controls playsinline preload="metadata" src="video%20clipping%20tool.mp4#t=0.5"></video><figcaption><b>Video clipping tool</b><small>Example · Side-income hook</small></figcaption></figure>
+<figure class="vid"><video controls playsinline preload="metadata" src="job%20hunting%20tool.mp4#t=0.5"></video><figcaption><b>Job-hunting tool</b><small>Example · Talking-head demo</small></figcaption></figure>
+</div>
+<p style="margin-top:22px"><a class="btn g" href="https://drive.google.com/drive/folders/1YCgng7lOCUbq53qx-4AHFmaaVONRe7do" target="_blank" rel="noopener">Open full video folder &rarr;</a></p>
+</section>
+
+<section id="clients">
+<div class="eyebrow">Clients</div>
+<h2>Paid work with brands</h2>
+<div class="clients">
+<div class="card"><div class="logo">A</div><span class="tag">Paid collaboration</span><h3>Allipo</h3><p>Product-led UGC with a natural voice, clear demo and strong call to action.</p></div>
+<div class="card"><div class="logo">S</div><span class="tag">Paid collaboration</span><h3>Singdia</h3><p>Short-form content built on genuine first impressions and everyday benefits.</p></div>
+</div>
+</section>
+
+<section id="process">
+<div class="eyebrow">The process</div>
+<h2>From brief to ad that’s ready to run</h2>
+<div class="steps">
+<div class="step"><i>01</i><h3>Brief</h3><p>Share your product, goal and audience. A rough idea is enough.</p></div>
+<div class="step"><i>02</i><h3>Script</h3><p>I research your buyer and write hooks and talking points for approval.</p></div>
+<div class="step"><i>03</i><h3>Record</h3><p>Natural, vertical filming with clean audio and real product use.</p></div>
+<div class="step"><i>04</i><h3>Edit</h3><p>Captioned, paced for retention and formatted for each platform.</p></div>
+<div class="step"><i>05</i><h3>Deliver</h3><p>Final files, revisions and extra hooks so you can test more.</p></div>
+</div>
+<p class="hint">Swipe to see all steps &rarr;</p>
+</section>
+
+<section>
+<div class="contact">
+<div class="eyebrow">Let’s work together</div>
+<h2>Tell me about your product</h2>
+<p>Share your product and goals and I’ll get back to you soon.</p>
+<a class="btn p" href="mailto:lavanyaugc28@gmail.com?subject=UGC%20enquiry">lavanyaugc28@gmail.com</a>
+</div>
+</section>
+</main>
+
+<footer>&copy; 2026 Lavanya Sahni &middot; Tech UGC creator</footer>
+</body>
+</html>
